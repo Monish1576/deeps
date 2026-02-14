@@ -15,6 +15,8 @@ View your app in AI Studio: https://ai.studio/apps/drive/1d3QXIPid5FVaXylEB0Ircx
 
 1. Install dependencies:
    `npm install`
+   
+   Note: The `node_modules` directory has been removed from this repository to keep the upload size small. After cloning, run `npm install` to restore dependencies locally.
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
